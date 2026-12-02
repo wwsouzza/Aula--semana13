@@ -1,0 +1,2 @@
+No progrma escolha_do_modelo, podemos verificar que um dos inversores (INV-05) apresenta uma produtividade menor que os outros. Outro importante fator que encontramos é que no INV-03, temos elevada baixo performance após as 15:00 hrs.
+Por fim verificamos que utilizando o modelo de arvore de decisão, o Gini geral é de 0,2101 e que os preditores ficam bem abaixo de 0,5, sendo o modelo de arvore de decisão uma possibilidade na análise dos dados.  
